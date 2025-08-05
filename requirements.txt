@@ -1,0 +1,4 @@
+statsbombpy
+requests
+pandas
+jupyter
